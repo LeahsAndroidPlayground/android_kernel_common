@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "157d9f38_57732105",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1961395
+      },
+      "writtenOn": "2026-07-15T09:54:19Z",
+      "side": 1,
+      "message": "I think this conflicts with http://r.android.com/4130898",
+      "revId": "fe931068d9e4d1a354fe4e5f36da59531a3b2b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    }
+  ]
+}
