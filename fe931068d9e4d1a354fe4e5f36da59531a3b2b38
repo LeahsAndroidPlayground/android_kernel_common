@@ -16,6 +16,24 @@
       "message": "I think this conflicts with http://r.android.com/4130898",
       "revId": "fe931068d9e4d1a354fe4e5f36da59531a3b2b38",
       "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8a7ce7eb_8cb00523",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 4
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1572468
+      },
+      "writtenOn": "2026-07-15T10:53:13Z",
+      "side": 1,
+      "message": "Thanks, Ulises! I spoke with Stefania and Mihai today and they\u0027re going to take this work forward to resolve the presubmit issues. I suspect this patch was so they are able to investigate the failures further.",
+      "parentUuid": "157d9f38_57732105",
+      "revId": "fe931068d9e4d1a354fe4e5f36da59531a3b2b38",
+      "serverId": "85c56323-6fa9-3386-8a01-6480fb634889"
     }
   ]
 }
